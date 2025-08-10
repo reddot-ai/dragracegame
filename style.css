@@ -1,0 +1,50 @@
+body{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-color: rgb(244, 244, 244);
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    border: 5px solid black;
+    border-radius: 20px;
+    margin: 50px;
+    margin-top: 50px;
+    background-color: rgb(154, 151, 154);
+    
+    
+}
+.buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+     border-radius: 50px; /* Increase the value for more roundness */
+    padding: 10px 20px;
+    
+    
+    
+   
+   
+    
+}
+button {
+    border-radius: 25px; /* Adjust for desired roundness */
+    padding: 10px 20px;  /* Optional: for better appearance */
+    border: none;        /* Optional: removes default border */
+    outline: none;
+    cursor: pointer;    /* Optional: changes cursor to pointer on hover */
+}
+button:hover {
+    background-color: #ddd; /* Optional: changes background color on hover */
+    transition: background-color 0.3s ease; /* Optional: smooth transition */
+}
+#textmodifier {
+    font-size: 25px;
+    font-weight: bold;
+    color: rgb(153, 43, 43);
+}
